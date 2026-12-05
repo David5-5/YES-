@@ -100,9 +100,9 @@ nav a {
 .botb {
     color: #00ff66;
     text-shadow:
-        0 0 5px #00ff66,
-        0 0 12px #00ff66,
-        0 0 25px #00ff66;
+        0 0 5px #00CC52,
+        0 0 12px #00CC52,
+        0 0 25px #00CC52;
 }
 
 /* OFFTOPIC - YELLOW */
@@ -110,9 +110,9 @@ nav a {
 .offtopic {
     color: #ffff00;
     text-shadow:
-        0 0 5px #ffff00,
-        0 0 12px #ffff00,
-        0 0 25px #ffff00;
+        0 0 5px 	#D6D600,
+        0 0 12px 	#D6D600,
+        0 0 25px 	#D6D600;
 }
 
 /* IQPILL - RED */
@@ -120,9 +120,9 @@ nav a {
 .iqpill {
     color: #ff2222;
     text-shadow:
-        0 0 5px #ff2222,
-        0 0 12px #ff2222,
-        0 0 25px #ff2222;
+        0 0 5px #D91F1F,
+        0 0 12px #D91F1F,
+        0 0 25px #D91F1F;
 }
 
 /* LOOKSMAXXING - BLUE */
@@ -130,9 +130,9 @@ nav a {
 .looksmaxxing {
     color: #168bff;
     text-shadow:
-        0 0 5px #168bff,
-        0 0 12px #168bff,
-        0 0 25px #168bff;
+        0 0 5px #126BCC,
+        0 0 12px #126BCC,
+        0 0 25px #126BCC;
 }
 
 /* HOVER EFFECT */
