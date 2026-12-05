@@ -1,19 +1,197 @@
-.botb {
-  color: #00ff66;
-  text-shadow: 0 0 5px #00ff66, 0 0 15px #00ff66;
+
+/* =========================
+   YES! WEBSITE DESIGN
+   ========================= */
+
+* {
+    box-sizing: border-box;
 }
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #000000;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* =========================
+   HEADER
+   ========================= */
+
+header {
+    border-bottom: 1px solid #333333;
+}
+
+.topbar {
+    height: 110px;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+/* PROFILE */
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.avatar {
+    width: 58px;
+    height: 58px;
+    background: #171717;
+    border: 1px solid #555555;
+    display: grid;
+    place-items: center;
+    font-size: 30px;
+}
+
+/* WEBSITE LOGO */
+
+.logo {
+    font-size: 65px;
+    font-weight: 900;
+    letter-spacing: -3px;
+    margin: 0;
+    color: white;
+    text-align: center;
+}
+
+/* ACCOUNT LINKS */
+
+.account {
+    text-align: right;
+    color: #aaaaaa;
+    font-size: 14px;
+}
+
+/* =========================
+   CATEGORY NAVIGATION
+   ========================= */
+
+nav {
+    min-height: 65px;
+    border-top: 1px solid #222222;
+    border-bottom: 1px solid #222222;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 40px;
+    padding: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: 900;
+    font-size: 17px;
+    transition: 0.25s ease;
+}
+
+/* BOTB - GREEN */
+
+.botb {
+    color: #00ff66;
+    text-shadow:
+        0 0 5px #00ff66,
+        0 0 12px #00ff66,
+        0 0 25px #00ff66;
+}
+
+/* OFFTOPIC - YELLOW */
 
 .offtopic {
-  color: #ffff00;
-  text-shadow: 0 0 5px #ffff00, 0 0 15px #ffff00;
+    color: #ffff00;
+    text-shadow:
+        0 0 5px #ffff00,
+        0 0 12px #ffff00,
+        0 0 25px #ffff00;
 }
+
+/* IQPILL - RED */
 
 .iqpill {
-  color: #ff2222;
-  text-shadow: 0 0 5px #ff2222, 0 0 15px #ff2222;
+    color: #ff2222;
+    text-shadow:
+        0 0 5px #ff2222,
+        0 0 12px #ff2222,
+        0 0 25px #ff2222;
 }
 
+/* LOOKSMAXXING - BLUE */
+
 .looksmaxxing {
-  color: #168bff;
-  text-shadow: 0 0 5px #168bff, 0 0 15px #168bff;
+    color: #168bff;
+    text-shadow:
+        0 0 5px #168bff,
+        0 0 12px #168bff,
+        0 0 25px #168bff;
+}
+
+/* HOVER EFFECT */
+
+nav a:hover {
+    filter: brightness(1.7);
+    transform: scale(1.12);
+}
+
+/* =========================
+   MAIN PAGE
+   ========================= */
+
+main {
+    min-height: calc(100vh - 175px);
+    padding: 30px;
+}
+
+/* =========================
+   MOBILE RESPONSIVENESS
+   ========================= */
+
+@media (max-width: 600px) {
+
+    .topbar {
+        grid-template-columns: 1fr auto;
+        height: auto;
+        padding: 15px;
+    }
+
+    .logo {
+        grid-column: 1 / -1;
+        grid-row: 1;
+        font-size: 48px;
+    }
+
+    .profile {
+        grid-column: 1;
+        grid-row: 2;
+        font-size: 13px;
+    }
+
+    .avatar {
+        width: 42px;
+        height: 42px;
+    }
+
+    .account {
+        grid-column: 2;
+        grid-row: 2;
+        font-size: 11px;
+    }
+
+    nav {
+        gap: 20px;
+        padding: 15px 8px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
 }
