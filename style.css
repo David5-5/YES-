@@ -1,56 +1,19 @@
-
-nav {
-  min-height: 65px;
-  border-top: 1px solid #222;
-  border-bottom: 1px solid #222;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 40px;
-  padding: 15px;
-}
-
-nav a {
-  text-decoration: none;
-  font-weight: 900;
-  font-size: 17px;
-  transition: 0.25s ease;
-}
-
-/* BOTB - GREEN */
 .botb {
   color: #00ff66;
-  text-shadow: 0 0 5px #00ff66,
-               0 0 12px #00ff66,
-               0 0 25px #00ff66;
+  text-shadow: 0 0 5px #00ff66, 0 0 15px #00ff66;
 }
 
-/* OFFTOPIC - YELLOW */
 .offtopic {
   color: #ffff00;
-  text-shadow: 0 0 5px #ffff00,
-               0 0 12px #ffff00,
-               0 0 25px #ffff00;
+  text-shadow: 0 0 5px #ffff00, 0 0 15px #ffff00;
 }
 
-/* IQPILL - RED */
 .iqpill {
   color: #ff2222;
-  text-shadow: 0 0 5px #ff2222,
-               0 0 12px #ff2222,
-               0 0 25px #ff2222;
+  text-shadow: 0 0 5px #ff2222, 0 0 15px #ff2222;
 }
 
-/* LOOKSMAXXING - BLUE */
 .looksmaxxing {
   color: #168bff;
-  text-shadow: 0 0 5px #168bff,
-               0 0 12px #168bff,
-               0 0 25px #168bff;
-}
-
-nav a:hover {
-  filter: brightness(1.7);
-  transform: scale(1.12);
+  text-shadow: 0 0 5px #168bff, 0 0 15px #168bff;
 }
