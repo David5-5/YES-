@@ -103,7 +103,7 @@ nav a {
 /* BOTB - GREEN */
 .botb {
     color: #00CC52;
-    -webkit-text-stroke: 3px black;
+    -webkit-text-stroke: 5px black;
     text-shadow:
         0 0 5px #00CC52,
         0 0 12px #00CC52,
@@ -113,7 +113,7 @@ nav a {
 /* OFFTOPIC - YELLOW */
 .offtopic {
     color: #D6D600;
-    -webkit-text-stroke: 3px black;
+    -webkit-text-stroke: 5px black;
     text-shadow:
         0 0 5px #D6D600,
         0 0 12px #D6D600,
@@ -123,7 +123,7 @@ nav a {
 /* IQPILL - RED */
 .iqpill {
     color: #D91F1F;
-    -webkit-text-stroke: 3px black;
+    -webkit-text-stroke: 5px black;
     text-shadow:
         0 0 5px #D91F1F,
         0 0 12px #D91F1F,
@@ -133,7 +133,7 @@ nav a {
 /* LOOKSMAXXING - BLUE */
 .looksmaxxing {
     color: #126BCC;
-    -webkit-text-stroke: 3px black;
+    -webkit-text-stroke: 5px black;
     text-shadow:
         0 0 5px #126BCC,
         0 0 12px #126BCC,
