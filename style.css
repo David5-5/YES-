@@ -97,25 +97,49 @@ nav a {
 
 
 
+
+
+
+/* BOTB - GREEN */
 .botb {
     color: #00CC52;
-    text-shadow: 0 0 5px #00CC52, 0 0 12px #00CC52, 0 0 25px #00CC52;
+    -webkit-text-stroke: 1px black;
+    text-shadow:
+        0 0 5px #00CC52,
+        0 0 12px #00CC52,
+        0 0 25px #00CC52;
 }
 
+/* OFFTOPIC - YELLOW */
 .offtopic {
     color: #D6D600;
-    text-shadow: 0 0 5px #D6D600, 0 0 12px #D6D600, 0 0 25px #D6D600;
+    -webkit-text-stroke: 1px black;
+    text-shadow:
+        0 0 5px #D6D600,
+        0 0 12px #D6D600,
+        0 0 25px #D6D600;
 }
 
+/* IQPILL - RED */
 .iqpill {
     color: #D91F1F;
-    text-shadow: 0 0 5px #D91F1F, 0 0 12px #D91F1F, 0 0 25px #D91F1F;
+    -webkit-text-stroke: 1px black;
+    text-shadow:
+        0 0 5px #D91F1F,
+        0 0 12px #D91F1F,
+        0 0 25px #D91F1F;
 }
 
+/* LOOKSMAXXING - BLUE */
 .looksmaxxing {
     color: #126BCC;
-    text-shadow: 0 0 5px #126BCC, 0 0 12px #126BCC, 0 0 25px #126BCC;
+    -webkit-text-stroke: 1px black;
+    text-shadow:
+        0 0 5px #126BCC,
+        0 0 12px #126BCC,
+        0 0 25px #126BCC;
 }
+
 /* HOVER EFFECT */
 
 nav a:hover {
